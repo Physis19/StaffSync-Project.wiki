@@ -113,55 +113,55 @@ A classe `EmployeeManager` é responsável por gerenciar informações de funcio
 
 ## Descrição dos métodos e atributos
 
-* Métodos para o **setor**:
-### createSector
+### Métodos para o setor:
+**createSector**:
 O método createSector da classe SectorManager é responsável por criar um novo setor no sistema. Ele recebe como parâmetros o nome e a descrição do novo setor a ser criado. O método gera um ID único para o novo setor, verifica se já existe um setor com esse ID na lista de setores existentes e, se não houver duplicação, cria um novo setor com o ID gerado, o nome e a descrição fornecidos. O novo setor é então adicionado à lista de setores gerenciados pela classe e retornado como resultado da criação.
 | Método                                       | Descrição                                                                                     |
 |----------------------------------------------|-----------------------------------------------------------------------------------------------|
 | `createSector(String name, String description)` | Cria um novo setor com o nome e descrição fornecidos, garantindo que o ID seja único. Retorna o setor criado. |
 
-### listSector
+**listSector**:
 O método listSector da classe SectorManager retorna uma lista contendo informações sobre um setor específico com base em seu ID. Ele permite a recuperação de detalhes específicos sobre um setor, como nome e descrição, usando o ID do setor como referência.
 
 | Método                    | Descrição                                          |
 |---------------------------|----------------------------------------------------|
 | `listSector(int sectorId)` | Retorna informações sobre um setor com base em seu ID. |
 
-### removeSector
+**removeSector**:
 O método removeSector da classe SectorManager permite a remoção de um setor específico da lista de setores do sistema. Ele recebe como parâmetro o setor que deve ser removido e, em seguida, remove-o da lista, efetivamente excluindo o setor do sistema.
 | Método                            | Descrição                                          |
 |-----------------------------------|----------------------------------------------------|
 | `removeSector(Sector sector)`     | Remove o setor especificado da lista de setores no sistema. |
 
-### updateSector
+**updateSector**:
 O método updateSector da classe SectorManager é responsável por atualizar as informações de um setor existente com base em seu ID. Ele recebe como parâmetros o ID do setor a ser atualizado, um novo nome e uma nova descrição para o setor. O método percorre a lista de setores gerenciados pela classe e procura pelo setor com o ID fornecido. Se o setor for encontrado, suas informações de nome e descrição são atualizadas com os novos valores fornecidos, e o setor atualizado é retornado como resultado da operação.
 | Método                                              | Descrição                                                                                     |
 |-----------------------------------------------------|-----------------------------------------------------------------------------------------------|
 | `updateSector(String id, String name, String description)` | Atualiza as informações de um setor com base em seu ID, nome e descrição. Retorna o setor atualizado. |
 
-### addEmployeeToSector
+**addEmployeeToSector**:
 O método addEmployeeToSector da classe SectorManager permite adicionar um funcionário a um setor específico no sistema. Ele recebe como parâmetros o setor ao qual o funcionário será adicionado e o próprio funcionário a ser adicionado. O método verifica se tanto o setor quanto o funcionário são válidos (não nulos). Em seguida, ele verifica se o funcionário já pertence ao setor. Se o funcionário já estiver associado ao setor, uma exceção é lançada, indicando que o funcionário já faz parte do setor. Caso contrário, o funcionário é adicionado à lista de funcionários do setor.
 | Método                                       | Descrição                                                                                     |
 |----------------------------------------------|-----------------------------------------------------------------------------------------------|
 | `addEmployeeToSector(Sector sector, Employee employee)` | Adiciona um funcionário a um setor específico, garantindo que o funcionário não esteja associado ao setor. |
 
-### sectorExists
+**sectorExists**:
 
 O método sectorExists da classe SectorManager verifica se um setor com um nome específico existe na lista de setores gerenciados pelo sistema. Ele recebe como parâmetro o nome do setor a ser verificado. O método percorre a lista de setores e compara o nome de cada setor com o nome fornecido como parâmetro. Se um setor com o nome correspondente for encontrado, ele é retornado como resultado. Caso nenhum setor corresponda ao nome fornecido, uma exceção é lançada para indicar que o setor não existe.
 | Método                                  | Descrição                                                                                     |
 |-----------------------------------------|-----------------------------------------------------------------------------------------------|
 | `sectorExists(String name)`             | Verifica se um setor com o nome especificado existe na lista de setores. Retorna o setor se existir. |
 
-### getSectorById
+**getSectorById**:
 O método getSectorById da classe SectorManager permite a recuperação de um setor com base em seu ID único. Ele recebe como parâmetro o ID do setor a ser recuperado e, em seguida, percorre a lista de setores gerenciados pelo sistema. Se um setor com o ID correspondente for encontrado, ele é retornado como resultado. Caso nenhum setor com o ID especificado seja encontrado, uma exceção é lançada para indicar que o setor não existe.
 
 | Método                               | Descrição                                                                                     |
 |--------------------------------------|-----------------------------------------------------------------------------------------------|
 | `getSectorById(String id)`           | Obtém um setor com base em seu ID único. Retorna o setor se encontrado.                       |
 
-* Métodos para o **funcionário**
+### Métodos para o funcionário
 
-### createEmployee
+**createEmployee**:
 
 Esse método é utilizado para cadastrar um novo funcionário no sistema.
 
@@ -173,7 +173,7 @@ Esse método é utilizado para cadastrar um novo funcionário no sistema.
 | `salary`   | float   | Sim         | Indica o salário do funcionário        |
 
 
-### listEmployee
+**listEmployee**:
 Esse método serve para listar todos os funcionários da empresa.
 
 | Propriedade  | Valor                                      |
@@ -182,14 +182,14 @@ Esse método serve para listar todos os funcionários da empresa.
 | Assinatura   | `public List<Employee> listEmployee()`     |
 | Retorno      | Uma lista de objetos `Employee`.           |
 
-### deleteEmployee
+**deleteEmployee**:
 Esse método serve para excluir um usuário do sistema. O usuário precisa digitar o ID do funcionário que ele quer remover.
 
 | Método                             | Descrição                                                                                     |
 |------------------------------------|-----------------------------------------------------------------------------------------------|
 | `deleteEmployee(Employee employee)` | Remove o funcionário especificado da lista de funcionários.                                           |
 
-### getEmployeeById
+**getEmployeeById**:
 O método getEmployeeById da classe EmployeeManager permite a recuperação de um funcionário com base em seu ID único. Ele recebe como parâmetro o ID do funcionário a ser recuperado e, em seguida, percorre a lista de funcionários gerenciados pelo sistema. Se um funcionário com o ID correspondente for encontrado, ele é retornado como resultado. Caso nenhum funcionário com o ID especificado seja encontrado, uma exceção é lançada para indicar que o funcionário não foi encontrado.
 
 | Método                                 | Descrição                                                                                     |
@@ -197,7 +197,7 @@ O método getEmployeeById da classe EmployeeManager permite a recuperação de u
 | `getEmployeeById(String id)`           | Obtém um funcionário com base em seu ID único. Retorna o funcionário se encontrado.           |
 
 
-### updateEmployee
+**updateEmployee**:
 O método updateEmployee da classe EmployeeManager permite a atualização das informações de um funcionário existente no sistema com base em seu ID. Ele recebe como parâmetros o ID do funcionário, um novo nome, um novo setor, uma nova função (ou cargo) e um novo salário. O método percorre a lista de funcionários mantida pela classe e procura pelo funcionário com o ID fornecido. Se o funcionário for encontrado, suas informações são atualizadas com os novos valores de nome, função, salário e setor. Se o setor do funcionário for diferente do novo setor fornecido, a associação do funcionário ao setor também é atualizada. Por fim, o método retorna o funcionário atualizado.
 | Atributo  | Tipo       | Descrição                                                                |
 |-----------|------------|--------------------------------------------------------------------------|
