@@ -113,7 +113,7 @@ A classe `EmployeeManager` é responsável por gerenciar informações de funcio
 
 ## Descrição dos métodos e atributos
 
-### Métodos para o setor:
+### Métodos para o setor
 **createSector**:
 O método createSector da classe SectorManager é responsável por criar um novo setor no sistema. Ele recebe como parâmetros o nome e a descrição do novo setor a ser criado. O método gera um ID único para o novo setor, verifica se já existe um setor com esse ID na lista de setores existentes e, se não houver duplicação, cria um novo setor com o ID gerado, o nome e a descrição fornecidos. O novo setor é então adicionado à lista de setores gerenciados pela classe e retornado como resultado da criação.
 | Método                                       | Descrição                                                                                     |
