@@ -11,14 +11,14 @@ A interface `ISector` define um conjunto de métodos que representam as funciona
 
 | Método                     | Descrição                                    |
 |----------------------------|----------------------------------------------|
-| +getId()                   | Obtém o ID do setor.                         |
-| +setId(id: String)         | Define o ID do setor.                        |
-| +getName()                 | Obtém o nome do setor.                       |
-| +setName(name: String)     | Define o nome do setor.                      |
-| +getEmployees()            | Obtém a lista de funcionários do setor.     |
-| +setEmployees(employees: List<Employee>) | Define a lista de funcionários do setor. |
-| +getDescription()           | Obtém a descrição do setor.                  |
-| +setDescription(description: String) | Define a descrição do setor.           |
+| `getId()`                   | Obtém o ID do setor.                         |
+| `setId(id: String)`         | Define o ID do setor.                        |
+| `getName()`                 | Obtém o nome do setor.                       |
+| `setName(name: String)`     | Define o nome do setor.                      |
+| `getEmployees()`            | Obtém a lista de funcionários do setor.     |
+| `setEmployees(employees: List<Employee>)` | Define a lista de funcionários do setor. |
+| `getDescription()`           | Obtém a descrição do setor.                  |
+| `setDescription(description: String)` | Define a descrição do setor.           |
 
 ## <<Interface>> ISectorManager
 A interface `ISectorManager` define um conjunto de métodos que representam a gestão e manipulação de setores no projeto. Essa interface estabelece um contrato abstrato para operações relacionadas a setores, incluindo a criação, remoção, atualização e recuperação de informações sobre eles. Além disso, ela fornece métodos para adicionar funcionários a um setor, verificar a existência de um setor com base em seu nome e obter um setor pelo seu ID. A utilização desta interface permite uma gestão flexível e consistente dos setores em nosso sistema. A tabela a seguir detalha os métodos definidos na interface ISectorManager e suas respectivas descrições.
